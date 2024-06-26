@@ -1,0 +1,1 @@
+it is kind of DataType and it has just two option true or False, it uses 1 bite to sort data.
