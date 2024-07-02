@@ -16,6 +16,6 @@ Reference types store references (or addresses) to the actual data rather than t
 
 ### Common Reference Data Types:
 
-* Classes: User-defined or predefined types such as String, Scanner, ArrayList, etc.
-* Interfaces: Like Runnable, Serializable, etc.
-* Arrays: Collections of variables of the same type
+* **Classes:** User-defined or predefined types such as String, Scanner, ArrayList, etc.
+* **Interfaces:** Like Runnable, Serializable, etc.
+* **Arrays:** Collections of variables of the same type
