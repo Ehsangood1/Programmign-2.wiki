@@ -1,1 +1,0 @@
-there are a lot of ways to get input and output
