@@ -14,7 +14,7 @@ Like byte, short, int, long, float, double, boolean, char
 ### 2. Reference Data Types
 Reference types store references (or addresses) to the actual data rather than the data itself. All reference types are derived from the base class Object.
 
-###Common Reference Data Types:
+### Common Reference Data Types:
 
 * Classes: User-defined or predefined types such as String, Scanner, ArrayList, etc.
 * Interfaces: Like Runnable, Serializable, etc.
