@@ -52,8 +52,9 @@ The %d and %.2f are format specifiers:
 ## Format specifiers
 
 Common Conversion Types
--- | --
+
 %d | Decimal integer (e.g., 42)
+-- | --
 %f | Floating-point number (e.g., 3.14159)
 %s | String (e.g., "Hello")
 %c | Character (e.g., 'A')
