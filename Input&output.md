@@ -4,9 +4,7 @@ In the example above, we used the nextLine() method, which is used to read Strin
 
 
 
-`<html>
-<body>
-<!--StartFragment-->
+
 nextBoolean() | Reads a boolean value from the user
 -- | --
 nextByte() | Reads a byte value from the user
@@ -17,6 +15,3 @@ nextLine() | Reads a String value from the user
 nextLong() | Reads a long value from the user
 nextShort() | Reads a short value from the user
 
-<!--EndFragment-->
-</body>
-</html>`
