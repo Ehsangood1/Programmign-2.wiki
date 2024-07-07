@@ -3,15 +3,21 @@ Operators in Java are special symbols or keywords that perform operations on var
 
 Here’s a comprehensive guide to the operators in Java:
 
-## 1. Arithmetic Operators
+## Arithmetic Operators
 
 <html>
 <body>
-<!--StartFragment-->
+<!--StartFragment--><p>Arithmetic operators are used to perform basic mathematical operations.</p>
 Operator | Description | Example
 -- | -- | --
++ | Addition | a + b
+- | Subtraction | a - b
+* | Multiplication | a * b
+/ | Division | a / b
+% | Modulus (Remainder) | a % b
+++ | Increment | a++ or ++a
+-- | Decrement | a-- or --a
 
-
-</tbody><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
