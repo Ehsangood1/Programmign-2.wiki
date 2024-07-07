@@ -81,5 +81,8 @@ To write to a file, you can use classes like FileWriter and BufferedWriter.
 
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example5.java)
 
-
+**Explanation:**
+* **FileWriter** writes to character files.
+* **BufferedWriter** buffers the output for efficient writing.
+* **The try-with-resources statement** is used to ensure the file is closed properly.
 
