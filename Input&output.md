@@ -70,11 +70,11 @@ To read from a file, you can use classes like FileReader and BufferedReader. The
 
 Explanation:
 
-**FileReader** reads character files.
+ * **FileReader** reads character files.
 
-**BufferedReader** buffers the input for efficient reading.
+ * **BufferedReader** buffers the input for efficient reading.
 
-**The try-with-resources statement** ensures that the file is closed automatically.
+ * **The try-with-resources statement** ensures that the file is closed automatically.
 
 ## File Output
 To write to a file, you can use classes like FileWriter and BufferedWriter.
