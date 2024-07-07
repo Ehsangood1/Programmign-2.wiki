@@ -6,7 +6,7 @@ Here’s a comprehensive guide to the operators in Java:
 ## Arithmetic Operators
 
 Operator | Description | Example
--- | -- | --
+
 + | Addition | a + b
 - | Subtraction | a - b
 * | Multiplication | a * b
@@ -14,4 +14,5 @@ Operator | Description | Example
 % | Modulus (Remainder) | a % b
 ++ | Increment | a++ or ++a
 -- | Decrement | a-- or --a
+-- | -- | --
 
