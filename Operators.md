@@ -5,12 +5,13 @@ Here’s a comprehensive guide to the operators in Java:
 
 ## 1. Arithmetic Operators
 
+<html>
+<body>
+<!--StartFragment-->
 Operator | Description | Example
 -- | -- | --
-+ | Addition | a + b
-- | Subtraction | a - b
-* | Multiplication | a * b
-/ | Division | a / b
-% | Modulus (Remainder) | a % b
-++ | Increment | a++ or ++a
--- | Decrement | a-- or --a
+
+
+</tbody><!--EndFragment-->
+</body>
+</html>
