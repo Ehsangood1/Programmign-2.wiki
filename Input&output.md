@@ -76,20 +76,3 @@ Explanation:
 
 **The try-with-resources statement** ensures that the file is closed automatically.
 
-`
-import java.io.BufferedWriter;
-import java.io.FileWriter;
-import java.io.IOException;
-public class Main {
-    public static void main(String[] args) {
-        // Printing a message
-        System.out.print("Hello, ");
-        System.out.println("World!");
-
-        // Printing formatted text
-        int year = 2024;
-        double pi = 3.14159;
-        System.out.printf("The year is %d and the value of Pi is approximately %.2f", year, pi);
-    }
-}
-`
