@@ -1,8 +1,8 @@
 In Java, data types specify the different sizes and values that can be stored in variables. Java is a statically typed language, meaning every variable must have a declared type.
 
 # Categories of Data Types
-### Primitive Data Types
-### Reference Data Types
+## Primitive Data Types
+## Reference Data Types
 
 
 ### 1. Primitive Data Types
@@ -14,7 +14,7 @@ Like byte, short, int, long, float, double, boolean, char
 ### 2. Reference Data Types
 Reference types store references (or addresses) to the actual data rather than the data itself. All reference types are derived from the base class Object.
 
-### Common Reference Data Types:
+## Common Reference Data Types:
 
 * **Classes:** User-defined or predefined types such as String, Scanner, ArrayList, etc.
 * **Interfaces:** Like Runnable, Serializable, etc.
