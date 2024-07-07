@@ -6,13 +6,13 @@ Here’s a comprehensive guide to the operators in Java:
 ## Arithmetic Operators
 
 Operator | Description | Example
--- | -- | --
- + |Addition | a + b
- - | Subtraction | a - b
- * | Multiplication | a * b
- / | Division | a / b
-% | Modulus (Remainder) | a % b
- ++ | Increment | a++ or ++a
- -- | Decrement | a-- or --a
+-- | -- | -- | --
+ 1 | + |Addition | a + b
+ 2 | - | Subtraction | a - b
+ 3 |* | Multiplication | a * b
+ 4 | / | Division | a / b
+ 5 | % | Modulus (Remainder) | a % b
+ 6 | ++ | Increment | a++ or ++a
+ 7 | -- | Decrement | a-- or --a
 
 
