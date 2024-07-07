@@ -6,7 +6,7 @@ In the [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-
 
 
 nextBoolean() | Reads a boolean value from the user
-
+-- | --
 nextByte() | Reads a byte value from the user
 nextDouble() | Reads a double value from the user
 nextFloat() | Reads a float value from the user
