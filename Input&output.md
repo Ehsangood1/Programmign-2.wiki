@@ -69,6 +69,9 @@ To read from a file, you can use classes like FileReader and BufferedReader. The
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example3.java)
 
 Explanation:
+
 FileReader reads character files.
+
 BufferedReader buffers the input for efficient reading.
+
 The try-with-resources statement ensures that the file is closed automatically.
