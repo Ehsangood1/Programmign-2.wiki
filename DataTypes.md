@@ -19,3 +19,5 @@ Reference types store references (or addresses) to the actual data rather than t
 * **Classes:** User-defined or predefined types such as String, Scanner, ArrayList, etc.
 * **Interfaces:** Like Runnable, Serializable, etc.
 * **Arrays:** Collections of variables of the same type
+
+[Example](https://github.com/Ehsangood1/Programmign-2/blob/main/01-Data-Type/Data-Type-Example2.java)
