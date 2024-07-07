@@ -31,6 +31,7 @@ For console output, Java uses the **System.out** stream. The **System.out.print*
 
 3. System.out.printf
    Stands for "print format" and is used for formatted output.
+
    **For Example:** 
    System.out.printf("The year is %d and the value of Pi is approximately %.2f%n", year, pi);
    %n is like pushing Enter on the keyboard, going to another line. But it works at the end of the test or passage, not in the middle.
