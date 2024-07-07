@@ -1,6 +1,6 @@
 ## Input Types
 
-In the example above, we used the nextLine() method, which is used to read Strings. To read other types, look at the table below:
+In the [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example1.java) above, we used the nextLine() method, which is used to read Strings. To read other types, look at the table below:
 
 
 
