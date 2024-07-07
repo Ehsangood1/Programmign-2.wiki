@@ -76,7 +76,8 @@ Explanation:
 
 **The try-with-resources statement** ensures that the file is closed automatically.
 
-`import java.io.BufferedWriter;
+`
+import java.io.BufferedWriter;
 import java.io.FileWriter;
 import java.io.IOException;
 public class Main {
@@ -90,4 +91,5 @@ public class Main {
         double pi = 3.14159;
         System.out.printf("The year is %d and the value of Pi is approximately %.2f", year, pi);
     }
-}`
+}
+`
