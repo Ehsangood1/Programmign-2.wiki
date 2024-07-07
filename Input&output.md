@@ -79,6 +79,7 @@ Explanation:
 ## File Output
 To write to a file, you can use classes like FileWriter and BufferedWriter.
 
+**Example: Writing to a File**
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example5.java)
 
 **Explanation:**
