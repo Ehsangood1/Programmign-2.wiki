@@ -22,3 +22,14 @@ In this [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input
 
 Console Output
 For console output, Java uses the **System.out** stream. The **System.out.print** and **System.out.println** methods are the most common methods for printing output. [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example3.java)
+
+Analysing this Example:
+
+printf: Stands for "print format" and is used for formatted output.
+
+"The year is %d and the value of Pi is approximately %.2f%n": The format string where %d is a placeholder for an integer, %f is a placeholder for a floating-point number, and %n is a platform-independent newline character.
+year and pi: The variables to be formatted and inserted into the placeholders.
+The %d and %.2f are format specifiers:
+
+%d: Formats the integer (year) as a decimal.
+%.2f: Formats the floating-point number (pi) to 2 decimal places.
