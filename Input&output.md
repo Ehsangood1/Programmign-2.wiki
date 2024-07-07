@@ -50,7 +50,7 @@ The %d and %.2f are format specifiers:
 %.2f: Formats the floating-point number (pi) to 2 decimal places.
 
 ## Format specifiers
--- | --
+
 Common Conversion Types
 %d | Decimal integer (e.g., 42)
 -- | --
