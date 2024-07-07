@@ -48,3 +48,13 @@ The %d and %.2f are format specifiers:
 
 %d: Formats the integer (year) as a decimal.
 %.2f: Formats the floating-point number (pi) to 2 decimal places.
+
+## Format specifiers
+
+Common Conversion Types
+%d: Decimal integer (e.g., 42).
+%f: Floating-point number (e.g., 3.14159).
+%s: String (e.g., "Hello").
+%c: Character (e.g., 'A').
+%x: Hexadecimal integer (e.g., 0x2A for 42).
+%o: Octal integer (e.g., 052 for 42).
