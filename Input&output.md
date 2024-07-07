@@ -18,3 +18,7 @@ nextShort() | Reads a short value from the user
 
 In this [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example2.java), I use different methods to read data of various types.
 
+## output
+
+Console Output
+For console output, Java uses the **System.out** stream. The **System.out.print** and **System.out.println** methods are the most common methods for printing output.
