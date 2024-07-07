@@ -5,7 +5,7 @@ Here’s a comprehensive guide to the operators in Java:
 
 ## Arithmetic Operators
 
- . |Operator | Description | Example
+ Num |Operator | Description | Example
 -- | -- | -- | --
  1 | + |Addition | a + b
  2 | - | Subtraction | a - b
