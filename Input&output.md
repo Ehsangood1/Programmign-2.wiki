@@ -23,7 +23,21 @@ In this [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input
 Console Output
 For console output, Java uses the **System.out** stream. The **System.out.print** and **System.out.println** methods are the most common methods for printing output. [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example3.java)
 
-Analysing this Example:
+1. System.out.print
+   It will print in line. 
+
+2. System.out.println
+   It will go to the next line and print there.
+
+3. System.out.printf
+   Stands for "print format" and is used for formatted output.
+   **For Example:** 
+   System.out.printf("The year is %d and the value of Pi is approximately %.2f%n", year, pi);
+   %n is like pushing Enter on the keyboard, going to another line. But it works at the end of the test or passage, not in the middle.
+   \n this one works in the middle.
+   
+
+Analyzing this Example:
 
 printf: Stands for "print format" and is used for formatted output.
 
