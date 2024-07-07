@@ -60,3 +60,9 @@ Common Conversion Types
 %c | Character (e.g., 'A')
 %x | Hexadecimal integer (e.g., 0x2A for 42)
 %o | Octal integer (e.g., 052 for 42)
+
+
+## File Input
+To read from a file, you can use classes like FileReader and BufferedReader. The BufferedReader class provides buffering for efficient reading.
+**Example: Reading from a File**
+[Example](https://github.com/Ehsangood1/Programmign-2/blob/main/02-Input-Output/Example3.java)
