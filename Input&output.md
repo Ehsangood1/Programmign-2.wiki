@@ -76,3 +76,6 @@ Explanation:
 
 **The try-with-resources statement** ensures that the file is closed automatically.
 
+## File Output
+To write to a file, you can use classes like FileWriter and BufferedWriter.
+
