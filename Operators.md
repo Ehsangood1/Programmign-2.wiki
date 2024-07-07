@@ -5,9 +5,6 @@ Here’s a comprehensive guide to the operators in Java:
 
 ## Arithmetic Operators
 
-<html>
-<body>
-<!--StartFragment--><p>Arithmetic operators are used to perform basic mathematical operations.</p>
 Operator | Description | Example
 -- | -- | --
 + | Addition | a + b
@@ -18,6 +15,3 @@ Operator | Description | Example
 ++ | Increment | a++ or ++a
 -- | Decrement | a-- or --a
 
-<!--EndFragment-->
-</body>
-</html>
