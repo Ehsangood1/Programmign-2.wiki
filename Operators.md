@@ -8,7 +8,7 @@ Here’s a comprehensive guide to the operators in Java:
 Operator | Description | Example
 -- | -- | --
 
-+ | Addition | a + b
++|Addition|a + b
 - | Subtraction | a - b
 * | Multiplication | a * b
 / | Division | a / b
