@@ -39,8 +39,8 @@ Num | Operator | Description | Example
 -- | -- | -- | --
 
 1 | && | Logical AND | a && b
-2 | \|\| | Logical OR | a \|\| b
-3 | ! | Logical NOT | !a
+2 | \|\| Logical OR | a \|\| b
+3 | !  | Logical NOT | !a
 
 
 
