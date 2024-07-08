@@ -42,6 +42,19 @@ Num | Operator | Description | Example
 3 | !  | Logical NOT | !a
 
 
+## Bitwise Operators
+Bitwise operators perform operations on the binary representations of integers.
+
+NUM | Operator | Description | Example
+-- | -- | -- | --
+1 | & | Bitwise AND | a & b
+2 | \| | Bitwise OR | a \| b
+3 | ^ | Bitwise XOR | a ^ b
+4 | ~ | Bitwise NOT | ~a
+5 | << | Left shift | a << 2
+6 | >> | Right shift | a >> 2
+7 | >>> | Unsigned right shift | a >>> 2
+
 
 
 
