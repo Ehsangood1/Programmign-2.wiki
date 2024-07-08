@@ -15,4 +15,20 @@ Here’s a comprehensive guide to the operators in Java:
  6 | ++ | Increment | a++ or ++a
  7 | -- | Decrement | a-- or --a
 
+[Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example1.java)
+
+
+NUM | Operator | Description | Example
+-- | -- | -- | --
+== | Equal to | a == b
+!= | Not equal to | a != b
+> | Greater than | a > b
+< | Less than | a < b
+>= | Greater than or equal to | a >= b
+<= | Less than or equal to | a <= b
+
+
+
+
+
 
