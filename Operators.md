@@ -17,6 +17,8 @@ Here’s a comprehensive guide to the operators in Java:
 
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example1.java)
 
+## Relational Operators
+Relational operators are used to compare two values and return a boolean result.
 
 NUM | Operator | Description | Example
 -- | -- | -- | --
