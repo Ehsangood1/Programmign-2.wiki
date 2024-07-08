@@ -19,7 +19,7 @@ Here’s a comprehensive guide to the operators in Java:
 
 
 NUM | Operator | Description | Example
---| -- | -- | -- | --
+-- | -- | -- | --
 1 | == | Equal to | a == b
 2 | != | Not equal to | a != b
 3 | > | Greater than | a > b
