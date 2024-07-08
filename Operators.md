@@ -19,13 +19,13 @@ Here’s a comprehensive guide to the operators in Java:
 
 
 NUM | Operator | Description | Example
--- | -- | -- | --
-== | Equal to | a == b
-!= | Not equal to | a != b
-> | Greater than | a > b
-< | Less than | a < b
->= | Greater than or equal to | a >= b
-<= | Less than or equal to | a <= b
+1 | -- | -- | -- | --
+2 | == | Equal to | a == b
+3 | != | Not equal to | a != b
+4 | > | Greater than | a > b
+5 | < | Less than | a < b
+6 | >= | Greater than or equal to | a >= b
+7 | <= | Less than or equal to | a <= b
 
 
 
