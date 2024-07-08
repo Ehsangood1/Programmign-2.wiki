@@ -31,6 +31,9 @@ NUM | Operator | Description | Example
 
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example2.java)
 
+## Logical Operators
+Logical operators are used to perform logical operations on boolean expressions.
+
 
 
 
