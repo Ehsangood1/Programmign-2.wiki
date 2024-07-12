@@ -101,6 +101,7 @@ The conditional (ternary) operator is a shorthand way to perform an if-else stat
 Operator | Description | Example
 -- | -- | --
 ? : | Ternary conditional | int result = (5 > 3) ? 10 : 20; // result is 10
+
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example7.java)
 
 ## Instanceof Operator
@@ -108,6 +109,8 @@ Operator | Description | Example
 NUM | Operator | Description | Example
 -- | -- | -- | --
 1 | instanceof | Checks if an object is an instance of a specific class or subclass | boolean result = "Hello" instanceof String; // result is true
+
+[Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example8.java)
 
 
 
