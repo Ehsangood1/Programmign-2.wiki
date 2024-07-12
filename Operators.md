@@ -56,6 +56,7 @@ NUM | Operator | Description | Example
 7 | >>> | Unsigned right shift | a >>> 2
 
 ## Unary Operators
+Unary operators are operators that operate on a single operand to produce a new value. They are used to perform various operations such as incrementing/decrementing a value by one, negating an expression, or inverting the value of a boolean.
 NUM | Operator | Description | Example
 -- | -- | -- | --
 1 | + | Unary plus (positive) | int result = +5; // result is 5
