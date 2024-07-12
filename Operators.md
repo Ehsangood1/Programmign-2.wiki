@@ -107,9 +107,9 @@ Operator | Description | Example
 <html>
 <body>
 <!--StartFragment-->
-Operator | Description | Example
--- | -- | --
-instanceof | Checks if an object is an instance of a specific class or subclass | boolean result = "Hello" instanceof String; // result is true
+NUM | Operator | Description | Example
+-- | -- | -- | --
+1 | instanceof | Checks if an object is an instance of a specific class or subclass | boolean result = "Hello" instanceof String; // result is true
 
 <!--EndFragment-->
 </body>
