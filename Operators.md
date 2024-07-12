@@ -104,15 +104,10 @@ Operator | Description | Example
 
 ## Instanceof Operator
 
-<html>
-<body>
-<!--StartFragment-->
 NUM | Operator | Description | Example
 -- | -- | -- | --
 1 | instanceof | Checks if an object is an instance of a specific class or subclass | boolean result = "Hello" instanceof String; // result is true
 
-<!--EndFragment-->
-</body>
-</html>
+
 
 
