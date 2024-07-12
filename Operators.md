@@ -101,6 +101,7 @@ The conditional (ternary) operator is a shorthand way to perform an if-else stat
 Operator | Description | Example
 -- | -- | --
 ? : | Ternary conditional | int result = (5 > 3) ? 10 : 20; // result is 10
+[Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example7.java)
 
 ## Instanceof Operator
 
