@@ -55,6 +55,15 @@ NUM | Operator | Description | Example
 6 | >> | Right shift | a >> 2
 7 | >>> | Unsigned right shift | a >>> 2
 
+## Unary Operators
+NUM | Operator | Description | Example
+-- | -- | -- | --
+1 | + | Unary plus (positive) | int result = +5; // result is 5
+2 | - | Unary minus (negation) | int result = -5; // result is -5
+3 | ++ | Increment (post) | int x = 5; x++; // x is 6
+4 | -- | Decrement (post) | int x = 5; x--; // x is 4
+5 | ! | Logical complement (not) | boolean flag = true; flag = !flag; // flag is false
+
 
 
 
