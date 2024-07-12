@@ -74,20 +74,20 @@ NUM | Operator | Description | Example
 Assignment operators in Java are used to assign values to variables. They can also be used to modify the current value of a variable by performing an operation on it and then assigning the result back to the variable.
 
 
-Operator | Description | Example
--- | -- | --
-= | Assignment | int result = 5; // result is 5
-+= | Add and assign | int result = 5; result += 3; // result is 8
--= | Subtract and assign | int result = 5; result -= 3; // result is 2
-*= | Multiply and assign | int result = 5; result *= 3; // result is 15
-/= | Divide and assign | int result = 5; result /= 3; // result is 1
-%= | Modulus and assign | int result = 5; result %= 3; // result is 2
-&= | Bitwise AND and assign | int result = 5; result &= 3; // result is 1
-` | =` | Bitwise OR and assign
-^= | Bitwise XOR and assign | int result = 5; result ^= 3; // result is 6
-<<= | Left shift and assign | int result = 5; result <<= 1; // result is 10
->>= | Right shift and assign | int result = 5; result >>= 1; // result is 2
->>>= | Unsigned right shift and assign | int result = 5; result >>>= 1; // result is 2
+NUM | Operator | Description | Example
+-- | -- | -- | --
+1 | = | Assignment | int result = 5; // result is 5
+2 | += | Add and assign | int result = 5; result += 3; // result is 8
+3 | -= | Subtract and assign | int result = 5; result -= 3; // result is 2
+4 | *= | Multiply and assign | int result = 5; result *= 3; // result is 15
+5 | /= | Divide and assign | int result = 5; result /= 3; // result is 1
+6 | %= | Modulus and assign | int result = 5; result %= 3; // result is 2
+7 | &= | Bitwise AND and assign | int result = 5; result &= 3; // result is 1
+8 | ` | =` | Bitwise OR and assign
+9 | ^= | Bitwise XOR and assign | int result = 5; result ^= 3; // result is 6
+10| <<= | Left shift and assign | int result = 5; result <<= 1; // result is 10
+11| >>= | Right shift and assign | int result = 5; result >>= 1; // result is 2
+12| >>>= | Unsigned right shift and assign | int result = 5; result >>>= 1; // result is 2
 
 
 
