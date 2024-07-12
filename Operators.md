@@ -91,5 +91,18 @@ NUM | Operator | Description | Example
 
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example6.java)
 
+## Conditional (Ternary) Operator
+
+The conditional (ternary) operator is a shorthand way to perform an if-else statement. It is the only operator in Java that takes three operands.
+
+**condition ? expression1 : expression2;**
+
+
+Operator | Description | Example
+-- | -- | --
+? : | Ternary conditional | int result = (5 > 3) ? 10 : 20; // result is 10
+
+
+
 
 
