@@ -69,4 +69,27 @@ NUM | Operator | Description | Example
 
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example4.java)
 
+## Assignment Operators
+
+Assignment operators in Java are used to assign values to variables. They can also be used to modify the current value of a variable by performing an operation on it and then assigning the result back to the variable.
+
+
+Operator | Description | Example
+-- | -- | --
+= | Assignment | int result = 5; // result is 5
++= | Add and assign | int result = 5; result += 3; // result is 8
+-= | Subtract and assign | int result = 5; result -= 3; // result is 2
+*= | Multiply and assign | int result = 5; result *= 3; // result is 15
+/= | Divide and assign | int result = 5; result /= 3; // result is 1
+%= | Modulus and assign | int result = 5; result %= 3; // result is 2
+&= | Bitwise AND and assign | int result = 5; result &= 3; // result is 1
+` | =` | Bitwise OR and assign
+^= | Bitwise XOR and assign | int result = 5; result ^= 3; // result is 6
+<<= | Left shift and assign | int result = 5; result <<= 1; // result is 10
+>>= | Right shift and assign | int result = 5; result >>= 1; // result is 2
+>>>= | Unsigned right shift and assign | int result = 5; result >>>= 1; // result is 2
+
+
+
+
 
