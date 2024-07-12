@@ -54,6 +54,7 @@ NUM | Operator | Description | Example
 5 | << | Left shift | a << 2
 6 | >> | Right shift | a >> 2
 7 | >>> | Unsigned right shift | a >>> 2
+
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example5.java)
 
 ## Unary Operators
