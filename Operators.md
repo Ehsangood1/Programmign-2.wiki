@@ -89,7 +89,7 @@ NUM | Operator | Description | Example
 11| >>= | Right shift and assign | int result = 5; result >>= 1; // result is 2
 12| >>>= | Unsigned right shift and assign | int result = 5; result >>>= 1; // result is 2
 
-
+[Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example6.java)
 
 
 
