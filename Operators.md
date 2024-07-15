@@ -119,6 +119,8 @@ NUM | Operator | Description | Example
 Automatically done by the Java compiler.
 Converting a smaller type to a larger type size.
 Examples: byte to short, short to int, int to long, long to float, float to double.
+
+
 **Narrowing Casting (Explicit)**
 
 Manually done by the programmer.
