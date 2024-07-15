@@ -112,6 +112,21 @@ NUM | Operator | Description | Example
 
 [Example](https://github.com/Ehsangood1/Programmign-2/blob/main/03-Operators/Example8.java)
 
+## Type Cast Operator
+
+**Widening Casting (Implicit)**
+
+Automatically done by the Java compiler.
+Converting a smaller type to a larger type size.
+Examples: byte to short, short to int, int to long, long to float, float to double.
+**Narrowing Casting (Explicit)**
+
+Manually done by the programmer.
+Converting a larger type to a smaller size type.
+Examples: double to float, float to long, long to int, int to short, short to byte.
+
+here is small project with all operator:
+
 
 
 
